@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-14",
+  "reference_url": "https://acaplanner.com/",
+  "sources": {
+    "hhs_fpl": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+    "irs_form_8962": "https://www.irs.gov/forms-pubs/about-form-8962",
+    "irs_pub_974": "https://www.irs.gov/publications/p974",
+    "irs_rp_2014_41": "https://www.irs.gov/pub/irs-drop/rp-14-41.pdf"
+  },
+  "years": {
+    "2026": {
+      "irs_rev_proc": "IRS Rev. Proc. 2025-25",
+      "hhs_fpl_year": 2025,
+      "cliff_active": true,
+      "form_8962_line_28_repayment_cap_eliminated": true,
+      "max_applicable_pct": 0.0996,
+      "hhs_fpl_base": {
+        "lower48": 15650,
+        "ak": 19550,
+        "hi": 17990
+      },
+      "hhs_fpl_increment": {
+        "lower48": 5500,
+        "ak": 6880,
+        "hi": 6330
+      },
+      "table2_brackets": [
+        {
+          "min_fpl": 0,
+          "max_fpl": 133,
+          "start_pct": 0.021,
+          "end_pct": 0.021
+        },
+        {
+          "min_fpl": 133,
+          "max_fpl": 150,
+          "start_pct": 0.0314,
+          "end_pct": 0.0419
+        },
+        {
+          "min_fpl": 150,
+          "max_fpl": 200,
+          "start_pct": 0.0419,
+          "end_pct": 0.066
+        },
+        {
+          "min_fpl": 200,
+          "max_fpl": 250,
+          "start_pct": 0.066,
+          "end_pct": 0.0844
+        },
+        {
+          "min_fpl": 250,
+          "max_fpl": 300,
+          "start_pct": 0.0844,
+          "end_pct": 0.0996
+        },
+        {
+          "min_fpl": 300,
+          "max_fpl": 400,
+          "start_pct": 0.0996,
+          "end_pct": 0.0996
+        }
+      ],
+      "magi_deduction_limits": {
+        "hsa_self": 4400,
+        "hsa_family": 8750,
+        "hsa_catchup_55_plus": 1000,
+        "traditional_ira": 7500,
+        "traditional_ira_catchup_50_plus": 1100,
+        "plan_401k_elective": 24500,
+        "plan_401k_catchup_50_plus": 8000
+      }
+    },
+    "2027": {
+      "irs_rev_proc": "IRS Rev. Proc. 2026-26",
+      "hhs_fpl_year": 2026,
+      "cliff_active": true,
+      "form_8962_line_28_repayment_cap_eliminated": true,
+      "max_applicable_pct": 0.1022,
+      "hhs_fpl_base": {
+        "lower48": 15960,
+        "ak": 19950,
+        "hi": 18360
+      },
+      "hhs_fpl_increment": {
+        "lower48": 5680,
+        "ak": 7100,
+        "hi": 6530
+      },
+      "table2_brackets": [
+        {
+          "min_fpl": 0,
+          "max_fpl": 133,
+          "start_pct": 0.0215,
+          "end_pct": 0.0215
+        },
+        {
+          "min_fpl": 133,
+          "max_fpl": 150,
+          "start_pct": 0.0323,
+          "end_pct": 0.043
+        },
+        {
+          "min_fpl": 150,
+          "max_fpl": 200,
+          "start_pct": 0.043,
+          "end_pct": 0.0677
+        },
+        {
+          "min_fpl": 200,
+          "max_fpl": 250,
+          "start_pct": 0.0677,
+          "end_pct": 0.0866
+        },
+        {
+          "min_fpl": 250,
+          "max_fpl": 300,
+          "start_pct": 0.0866,
+          "end_pct": 0.1022
+        },
+        {
+          "min_fpl": 300,
+          "max_fpl": 400,
+          "start_pct": 0.1022,
+          "end_pct": 0.1022
+        }
+      ],
+      "magi_deduction_limits": {
+        "hsa_self": 4500,
+        "hsa_family": 9000,
+        "hsa_catchup_55_plus": 1000,
+        "traditional_ira": 7500,
+        "traditional_ira_catchup_50_plus": 1100,
+        "plan_401k_elective": 25500,
+        "plan_401k_catchup_50_plus": 8500
+      }
+    }
+  }
+}
