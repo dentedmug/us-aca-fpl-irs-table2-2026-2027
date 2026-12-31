@@ -106,12 +106,12 @@
           "min_fpl": 150,
           "max_fpl": 200,
           "start_pct": 0.043,
-          "end_pct": 0.0677
+          "end_pct": 0.0678
         },
         {
           "min_fpl": 200,
           "max_fpl": 250,
-          "start_pct": 0.0677,
+          "start_pct": 0.0678,
           "end_pct": 0.0866
         },
         {
